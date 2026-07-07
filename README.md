@@ -1,38 +1,38 @@
-# Ariana's Little Star — In-Home Family Childcare
+# Ariana's Little Star — Family Child Care · Rockville, MD
 
 A fast, self-contained static website: `index.html` + `/assets` (custom CSS, vanilla
 JS, AI-generated imagery). No build step, no framework, no dependencies.
 
-## Fill in your details
+## Business details (already filled in)
 
-Search `index.html` for these placeholders and replace every occurrence:
+The site now carries the real business information:
 
-| Placeholder | Where it appears |
-|---|---|
-| `[City/Area]` | title/meta tags, hero, footer, contact, schema |
-| `[Full Address]` | contact section, footer, schema |
-| `[Phone]` | contact, footer (also update the `tel:+10000000000` links next to it) |
-| `[Email]` | contact, footer (also update the `mailto:hello@example.com` links) |
-| `[License #]` | trust bar, about, safety, FAQ, footer, schema |
-| `[Years of Experience]` | trust bar, about |
-| `[Weekly Rate]` | pricing card, schema |
-| `[Hours e.g. 7:00 AM–5:30 PM]` | timeline, contact, footer |
+- **Provider:** Jennifer Rodriguez
+- **Address:** 13011 Freeland Rd, Rockville, MD 20853
+- **Phone:** (301) 949-0760 · **Text:** (240) 743-6687
+- **Hours:** Monday–Friday, 7:30 AM – 5:30 PM
+- **Ages:** 6 weeks – 5 years · open since 2016
+- **Program:** Spanish immersion, play-based, licensed by the Maryland
+  State Department of Education, Maryland Child Care Scholarship accepted
 
-Also personalize:
+## Still to personalize
 
-- **Stats counters** — in the About section, edit the `data-count` numbers
-  (years, families served) on the `.count` spans.
-- **Availability ribbon** — hero text "2 openings for Fall 2026".
-- **Canonical URL / Open Graph** — replace `https://arianaslittlestar.com/` in
-  `<head>` with your real domain.
+- **License number** — the site says "licensed by the Maryland State Department
+  of Education" everywhere; add your registration number to the trust bar,
+  safety section, footer, and schema block when you'd like to display it.
+- **Weekly rate** — the pricing card currently says "call or text for current
+  rates." Add a dollar amount to `#enrollment` if you prefer to publish it.
+- **Email address** — contact/footer currently list call + text only. Add an
+  email row if you want one published.
+- **Testimonials** — the six quotes in `#testimonials` are SAMPLE placeholders.
+  Replace them with real family quotes before promoting the site widely.
 - **Forms** — the three forms (tour, waitlist, guide) show a local confirmation
   until you connect a form service. Create a free form at
   [formspree.io](https://formspree.io), then paste its endpoint URL into
   `FORM_ENDPOINT` at the bottom of `assets/js/main.js`.
-- **Map** — replace the `.map-placeholder` block in the Contact section with your
-  Google Maps embed iframe (Google Maps → Share → Embed a map).
 - **Parent Handbook** — replace `assets/parent-handbook.pdf` with your real PDF.
-- **Testimonials** — replace the sample quotes with real ones as you collect them.
+- **Photos** — imagery is AI-generated; swap in real (release-approved) photos
+  of your space any time.
 
 ## Run it locally
 
@@ -48,7 +48,7 @@ python3 -m http.server 8080
 The site auto-deploys to **GitHub Pages** on every push to `main`
 (`.github/workflows/deploy-pages.yml`) at:
 
-> https://iwillfindawayormakeone.github.io/anthem-site/
+> https://iwillfindawayormakeone.github.io/arianas-little-star/
 
 To use a custom domain instead: repo Settings → Pages → Custom domain, then
 update the canonical/OG URLs in `index.html`. Netlify, Cloudflare Pages, and

@@ -230,11 +230,11 @@
         var data = new FormData(form);
         fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
           .then(function (res) {
-            msg.textContent = res.ok ? successMsg : 'Something went wrong — please call or email us instead.';
+            msg.textContent = res.ok ? successMsg : 'Something went wrong — please call or text us instead.';
             if (res.ok) form.reset();
           })
           .catch(function () {
-            msg.textContent = 'Something went wrong — please call or email us instead.';
+            msg.textContent = 'Something went wrong — please call or text us instead.';
           });
       } else {
         msg.textContent = successMsg;
