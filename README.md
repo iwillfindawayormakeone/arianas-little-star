@@ -24,8 +24,15 @@ The site now carries the real business information:
   rates." Add a dollar amount to `#enrollment` if you prefer to publish it.
 - **Email address** — contact/footer currently list call + text only. Add an
   email row if you want one published.
-- **Testimonials** — the six quotes in `#testimonials` are SAMPLE placeholders.
-  Replace them with real family quotes before promoting the site widely.
+- **Testimonials** — `#testimonials` now shows one real review (from the
+  CareLuLu listing) plus links to Google/Yelp/CareLuLu/Winnie reviews. To add
+  more quotes, copy the `<blockquote class="t-card">` block and, once there are
+  two or more, remove `is-hidden` from `.carousel-nav` to bring back the
+  carousel arrows/dots.
+- **Photos** — the Google Business Profile photos can't be downloaded from this
+  environment (network policy). To use the real photos, save them from the
+  Google listing and drop them into `assets/img/`, then update the `<img>`
+  tags in `index.html`.
 - **Forms** — the three forms (tour, waitlist, guide) show a local confirmation
   until you connect a form service. Create a free form at
   [formspree.io](https://formspree.io), then paste its endpoint URL into
